@@ -92,16 +92,4 @@
 
 ---
 
-## 我的公开仓库
-
-| 仓库 | 说明 |
-|---|---|
-| [wangzhenye2019/mysql-scripts](https://github.com/wangzhenye2019/mysql-scripts) | MySQL 自动化运维脚本 |
-| [wangzhenye2019/utools-dba-toolbox](https://github.com/wangzhenye2019/utools-dba-toolbox) | DBA 工具箱 uTools 插件：SQL 格式化/方言互转/脱敏 + 215 条数据库脚本 |
-| [wangzhenye2019/my-toolbox](https://github.com/wangzhenye2019/my-toolbox) | 日常运维脚本与自动化工具箱 |
-| [wangzhenye2019/x79-xeon-driver-fix](https://github.com/wangzhenye2019/x79-xeon-driver-fix) | X79 + Xeon E5 v2 驱动修复 |
-| [victorhkok/soundtrack-player](https://github.com/victorhkok/soundtrack-player) | 声轨播放器（二开项目，遵循上游许可证） |
-
----
-
 *维护方式：用到才加，不好用就删。每季度清理一次失效/归档仓库。*
